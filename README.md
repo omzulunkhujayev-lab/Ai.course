@@ -1,0 +1,2 @@
+# Ai.course
+Suniy intelekt 
